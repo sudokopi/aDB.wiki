@@ -1,3 +1,3 @@
 Welcome to the aDB wiki!
 
-![aDB window]( aDB/screenshots/Screenshot from 2017-11-30 22-48-04.png )
+![aDB window](   https://github.com/budjako/aDB/blob/master/screenshots/adb%20window.png   )
